@@ -145,7 +145,7 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
         super.componentDidMount();
 
         document.body.classList.add('welcome-page');
-        document.title = interfaceConfig.APP_NAME;
+        document.title = "Quick meet";
 
         if (this.state.generateRoomNames) {
             this._updateRoomName();
@@ -239,7 +239,8 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
                                             id = 'enter_room_field'
                                             onChange = { this._onRoomChange }
                                             pattern = { ROOM_NAME_VALIDATE_PATTERN_STR }
-                                            placeholder = { this.state.roomPlaceholder }
+                                            // placeholder = { this.state.roomPlaceholder }
+                                            placeholder="Enter meet name"
                                             ref = { this._setRoomInputRef }
                                             type = 'text'
                                             value = { this.state.room } />
@@ -379,8 +380,8 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
             <div className = 'welcome-footer-centered'>
                 <div className = 'welcome-footer-padded'>
                     <div className = 'welcome-footer-row-block welcome-footer--row-1'>
-                        <div className = 'welcome-footer-row-1-text'>{t('welcomepage.jitsiOnMobile')}</div>
-                        <a
+                        {/* <div className = 'welcome-footer-row-1-text'>{t('welcomepage.jitsiOnMobile')}</div> */}
+                        {/* <a
                             className = 'welcome-badge'
                             href = { iosDownloadLink }
                             rel = 'noopener noreferrer'
@@ -388,8 +389,8 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
                             <img
                                 alt = { t('welcomepage.mobileDownLoadLinkIos') }
                                 src = './images/app-store-badge.png' />
-                        </a>
-                        <a
+                        </a> */}
+                        {/* <a
                             className = 'welcome-badge'
                             href = { androidDownloadLink }
                             rel = 'noopener noreferrer'
@@ -397,8 +398,8 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
                             <img
                                 alt = { t('welcomepage.mobileDownLoadLinkAndroid') }
                                 src = './images/google-play-badge.png' />
-                        </a>
-                        <a
+                        </a> */}
+                        {/* <a
                             className = 'welcome-badge'
                             href = { fDroidUrl }
                             rel = 'noopener noreferrer'
@@ -406,7 +407,7 @@ class WelcomePage extends AbstractWelcomePage<IProps> {
                             <img
                                 alt = { t('welcomepage.mobileDownLoadLinkFDroid') }
                                 src = './images/f-droid-badge.png' />
-                        </a>
+                        </a> */}
                     </div>
                 </div>
             </div>

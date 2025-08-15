@@ -133,7 +133,7 @@ body.welcome-page {
                 display: flex;
                 width: 100%;
                 text-align: left;
-                color: #253858;
+                color: #010814;
             }
 
             .enter-room-input-container {
@@ -241,7 +241,7 @@ body.welcome-page {
         padding: 4px;
         position: absolute;
         top: calc(35px - #{$welcomePageHeaderContainerMarginTop});
-        right: 0;
+        right: -98px;
         z-index: $zindex2;
 
         * {

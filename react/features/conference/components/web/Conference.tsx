@@ -175,10 +175,14 @@ class Conference extends AbstractConference<IProps, any> {
      *
      * @inheritdoc
      */
+    // override componentDidMount() {
+    //     document.title = `${this.props._roomName} | ${interfaceConfig.APP_NAME}`;
+    //     this._start();
+    // }
     override componentDidMount() {
-        document.title = `${this.props._roomName} | ${interfaceConfig.APP_NAME}`;
-        this._start();
-    }
+    document.title = "Quick meet";
+    this._start();
+}
 
     /**
      * Calls into legacy UI to update the application layout, if necessary.
